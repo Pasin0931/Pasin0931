@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=3000&pause=1000&color=22C55E&background=000000&center=true&vCenter=true&width=1000&height=80&lines=Hi%2C+I'm+Pasin+(Pluem);Pasin0931" alt="Pasin (Pluem)" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=52&duration=3000&pause=1000&color=22C55E&background=000000&center=true&vCenter=true&width=1000&height=110&lines=Hi%2C+I'm+Pasin+(Pluem);Pasin0931" alt="Pasin (Pluem)" width="100%" />
 </p>
 
 <p align="center">
@@ -40,7 +40,7 @@ In my free time, I love taking pictures and hanging out with friends 📷
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=60&text=Tech%20stack&fontSize=28&fontColor=22C55E&fontAlign=50&fontAlignY=55" alt="Tech stack" width="100%" />
 
-<table align="center">
+<table>
   <tr>
     <td><b>Languages</b></td>
     <td><img src="https://skillicons.dev/icons?i=python,cpp,js,ts&theme=dark" height="36" alt="Languages" /></td>
@@ -80,6 +80,6 @@ In my free time, I love taking pictures and hanging out with friends 📷
 <img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=60&text=GitHub%20stats&fontSize=28&fontColor=22C55E&fontAlign=50&fontAlignY=55" alt="GitHub stats" width="100%" />
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Pasin0931&show_icons=true&hide_border=true&bg_color=000000&title_color=22C55E&icon_color=22C55E&text_color=E5E7EB" alt="GitHub stats" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pasin0931&layout=compact&langs_count=6&card_width=420&hide_border=true&bg_color=000000&title_color=22C55E&text_color=E5E7EB" alt="Top languages" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Pasin0931&show_icons=true&hide_border=true&bg_color=000000&title_color=22C55E&icon_color=22C55E&text_color=E5E7EB&card_width=467" alt="GitHub stats" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pasin0931&layout=compact&langs_count=8&card_width=467&hide_border=true&bg_color=000000&title_color=22C55E&text_color=E5E7EB" alt="Top languages" width="49%" />
 </p>
