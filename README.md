@@ -80,6 +80,6 @@ In my free time, I love taking pictures and hanging out with friends 📷
 <img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=60&text=GitHub%20stats&fontSize=28&fontColor=22C55E&fontAlign=50&fontAlignY=55" alt="GitHub stats" width="100%" />
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Pasin0931&show_icons=true&hide_border=true&bg_color=000000&title_color=22C55E&icon_color=22C55E&text_color=E5E7EB&card_width=467" alt="GitHub stats" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Pasin0931&show_icons=true&hide_border=true&bg_color=000000&title_color=22C55E&icon_color=22C55E&text_color=E5E7EB&card_width=467&custom_title=Pasin0931's%20GitHub%20Stats" alt="GitHub stats" width="49%" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pasin0931&layout=compact&langs_count=8&card_width=467&hide_border=true&bg_color=000000&title_color=22C55E&text_color=E5E7EB" alt="Top languages" width="49%" />
 </p>
