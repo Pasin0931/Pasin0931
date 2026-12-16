@@ -23,9 +23,11 @@ I like making projects, working in team projects and joining hackathons. I'm alw
 
 In my free time, I love taking pictures and hanging out with friends 📷
 
+🏢 **Organizations:** KU Tech, KU Hacklab, The Pandemonium Abyss
+
 | 🎯 Main focus | 🌱 Secondary |
 |---|---|
-| DevOps, AI development, Physical AI & Robotics | Networking, Full-stack, Automation systems |
+| DevOps, AI development, Physical AI & Robotics | Networking, Full-Stack applications, Automation systems |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=60&text=Projects&fontSize=28&fontColor=22C55E&fontAlign=50&fontAlignY=55" alt="Projects" width="100%" />
 
@@ -38,25 +40,42 @@ In my free time, I love taking pictures and hanging out with friends 📷
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=60&text=Tech%20stack&fontSize=28&fontColor=22C55E&fontAlign=50&fontAlignY=55" alt="Tech stack" width="100%" />
 
-**Languages**<br/>
-<img src="https://skillicons.dev/icons?i=python,cpp,js,ts&theme=dark" alt="Languages" />
-
-**Frontend & Backend**<br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,fastapi&theme=dark" alt="Web" /><br/>
-<img src="https://img.shields.io/badge/OAuth_2.0-000000?style=for-the-badge&logo=openid&logoColor=22C55E" alt="OAuth" />
-
-**AI**<br/>
-<img src="https://skillicons.dev/icons?i=pytorch&theme=dark" alt="AI" />
-
-**Databases**<br/>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,supabase,prisma&theme=dark" alt="Databases" /><br/>
-<img src="https://img.shields.io/badge/SQLAlchemy_ORM-000000?style=for-the-badge&logo=sqlalchemy&logoColor=22C55E" alt="SQLAlchemy" />
-
-**DevOps & Cloud**<br/>
-<img src="https://skillicons.dev/icons?i=docker,linux,ubuntu,git,github,vercel,cloudflare&theme=dark" alt="DevOps" />
-
-**Physical AI & Robotics**<br/>
-<img src="https://skillicons.dev/icons?i=ros,arduino,raspberrypi&theme=dark" alt="Physical AI & Robotics" />
+<table align="center">
+  <tr>
+    <td><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=python,cpp,js,ts&theme=dark" height="36" alt="Languages" /></td>
+  </tr>
+  <tr>
+    <td><b>Frontend & Backend</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,fastapi&theme=dark" height="36" alt="Web" />
+      <img src="https://img.shields.io/badge/OAuth_2.0-000000?style=for-the-badge&logo=openid&logoColor=22C55E" height="36" alt="OAuth" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>AI</b></td>
+    <td><img src="https://skillicons.dev/icons?i=pytorch&theme=dark" height="36" alt="AI" /></td>
+  </tr>
+  <tr>
+    <td><b>Physical AI & Robotics</b></td>
+    <td><img src="https://skillicons.dev/icons?i=ros,arduino,raspberrypi&theme=dark" height="36" alt="Physical AI & Robotics" /></td>
+  </tr>
+  <tr>
+    <td><b>Databases</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,supabase,prisma&theme=dark" height="36" alt="Databases" />
+      <img src="https://img.shields.io/badge/SQLAlchemy_ORM-000000?style=for-the-badge&logo=sqlalchemy&logoColor=22C55E" height="36" alt="SQLAlchemy" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>DevOps & Cloud</b></td>
+    <td><img src="https://skillicons.dev/icons?i=docker,linux,ubuntu,git,github,vercel,cloudflare&theme=dark" height="36" alt="DevOps" /></td>
+  </tr>
+  <tr>
+    <td><b>CAD</b></td>
+    <td><img src="https://img.shields.io/badge/Onshape-000000?style=for-the-badge&logo=onshape&logoColor=22C55E" height="36" alt="Onshape" /></td>
+  </tr>
+</table>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=60&text=GitHub%20stats&fontSize=28&fontColor=22C55E&fontAlign=50&fontAlignY=55" alt="GitHub stats" width="100%" />
 
