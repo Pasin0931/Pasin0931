@@ -69,7 +69,10 @@ In my free time, I love taking pictures and hanging out with friends 📷
   </tr>
   <tr>
     <td><b>DevOps & Cloud</b></td>
-    <td><img src="https://skillicons.dev/icons?i=docker,linux,ubuntu,git,github,vercel,cloudflare&theme=dark" height="36" alt="DevOps" /></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=docker,linux,ubuntu,git,github,vercel,cloudflare&theme=dark" height="36" alt="DevOps" />
+      <img src="https://img.shields.io/badge/Tailscale-000000?style=for-the-badge&logo=tailscale&logoColor=22C55E" height="36" alt="Tailscale" />
+    </td>
   </tr>
   <tr>
     <td><b>CAD</b></td>
