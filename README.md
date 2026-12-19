@@ -7,7 +7,7 @@
   &nbsp;&nbsp;
   <img src="https://img.shields.io/badge/Status-Active-22C55E?style=for-the-badge&labelColor=000000" alt="Status: Active" />
   &nbsp;&nbsp;
-  <img src="https://hits.sh/github.com/Pasin0931.svg?style=for-the-badge&label=Visitors&color=22c55e&labelColor=000000" alt="Visitors" />
+  <img src="https://hits.sh/github.com/Pasin0931.svg?style=for-the-badge&label=Views&color=22c55e&labelColor=000000" alt="Views" />
 </p>
 
 <p align="center">
